@@ -1,0 +1,23 @@
+{
+  "face_miss_frames": 10,
+  "frame_resize": 0.7,
+  "max_move_pixels": 150,
+  "min_face_size": [
+    80,
+    80
+  ],
+  "smoothing_alpha": 0.7,
+  "distraction_alert_time": 3.0,
+  "sound_enabled": true,
+  "visual_alert_enabled": true,
+  "alert_frequency": 1000,
+  "alert_duration": 0.5,
+  "graph_length": 150,
+  "show_face_landmarks": true,
+  "show_movement_trail": true,
+  "trail_length": 30,
+  "target_fps": 30,
+  "skip_frames": 0,
+  "auto_pause_minutes": 0,
+  "break_reminder_minutes": 25
+}

@@ -1,0 +1,2 @@
+user_name,session_start,session_end,total_duration,focused_time,unfocused_time,focus_percentage,distraction_count,longest_focus_streak,average_focus_duration,average_distraction_duration,peak_focus_period,worst_focus_period,focus_score,recommendations
+lovnish,2025-10-29 01:42:01,2025-10-29 01:42:21,19.70158553123474,10.448652744293213,9.25293254852295,53.03457799235498,1,79,3.08431084950765,4.731225967407227,1:00 (49.4%),1:00 (49.4%),79.713831196942,['Short focus periods detected. Practice building concentration through meditation.']
