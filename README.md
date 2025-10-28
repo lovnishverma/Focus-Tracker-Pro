@@ -123,9 +123,13 @@
 ```
 
 ### Sample Report Output
-![Analytics Dashboard](https://via.placeholder.com/800x600/2c3e50/ffffff?text=Sample+Analytics+Dashboard)
+<img width="1696" height="916" alt="image" src="https://github.com/user-attachments/assets/8e406bb4-55ce-4891-91a1-311fd916d670" />
 
-*Actual charts showing focus distribution, timeline, and hourly breakdown*
+
+<img width="4465" height="2955" alt="analysis_lovnish_20251029_014221" src="https://github.com/user-attachments/assets/73f81210-cad8-4546-a181-560eb872aa8f" />
+
+
+*charts showing focus distribution, timeline, and hourly breakdown*
 
 ---
 
@@ -596,13 +600,12 @@ furnished to do so, subject to the following conditions:
 ## 📸 Screenshots
 
 ### Dashboard View
-![Dashboard](https://via.placeholder.com/800x600/34495e/ffffff?text=Focus+Dashboard)
+<img width="962" height="593" alt="image" src="https://github.com/user-attachments/assets/ab40fc83-21d6-4f69-8f51-fb20eec8e1b5" />
+
 
 ### Analytics Report
-![Analytics](https://via.placeholder.com/800x600/2ecc71/ffffff?text=Analytics+Report)
+<img width="4470" height="2955" alt="analysis_Lovnish_20251029_014607" src="https://github.com/user-attachments/assets/d47b1c65-36ac-4d0d-8493-d0f4fae48beb" />
 
-### Configuration
-![Config](https://via.placeholder.com/800x600/3498db/ffffff?text=Configuration+Panel)
 
 ---
 
