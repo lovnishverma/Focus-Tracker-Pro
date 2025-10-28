@@ -611,16 +611,16 @@ furnished to do so, subject to the following conditions:
 
 ## 📊 Stats
 
-![GitHub stars](https://img.shields.io/github/stars/yourusername/focus-tracker-pro?style=social)
-![GitHub forks](https://img.shields.io/github/forks/yourusername/focus-tracker-pro?style=social)
-![GitHub issues](https://img.shields.io/github/issues/yourusername/focus-tracker-pro)
-![GitHub pull requests](https://img.shields.io/github/issues-pr/yourusername/focus-tracker-pro)
+![GitHub stars](https://img.shields.io/github/stars/lovnishverma/focus-tracker-pro?style=social)
+![GitHub forks](https://img.shields.io/github/forks/lovnishverma/focus-tracker-pro?style=social)
+![GitHub issues](https://img.shields.io/github/issues/lovnishverma/focus-tracker-pro)
+![GitHub pull requests](https://img.shields.io/github/issues-pr/lovnishverma/focus-tracker-pro)
 
 ---
 
 <div align="center">
 
-**Made with ❤️ for focused learners worldwide**
+**Made with ❤️ by lovnish verma for focused learners worldwide**
 
 [⬆ Back to Top](#-focus-tracker-pro)
 
