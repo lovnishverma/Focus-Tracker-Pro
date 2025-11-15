@@ -1,0 +1,2 @@
+user_name,session_start,session_end,total_duration,focused_time,unfocused_time,focus_percentage,distraction_count,longest_focus_streak,average_focus_duration,average_distraction_duration,peak_focus_period,worst_focus_period,focus_score,recommendations
+Lovnish,2025-11-15 19:15:14,2025-11-15 19:20:36,321.4240097999573,273.4161102771759,48.007899045944214,85.06399706958426,6,301,0.8572839115347181,4.801757400686091,19:00 (15.4%),19:00 (15.4%),85.0255988278337,['Short focus periods. Consider short meditation or Pomodoro.']
